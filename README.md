@@ -5093,3 +5093,7 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+
+## Local push checks
+
+Run `git config --local core.hooksPath .githooks` once in each clone. Run `.githooks/pre-push` to check a clean committed checkout by hand. Checks run on the pushing machine. Node checks new README entries for duplicates, GitHub links, owner/repo labels and supported icons. Score badges are advisory.
